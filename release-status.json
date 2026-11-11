@@ -1,0 +1,9 @@
+{
+  "checked_on": "2026-11-11",
+  "platform": "codex",
+  "core": "humanizer_formal_codex-core",
+  "behavior_scope": "Bounded synthetic writing checks; no native Claude model or live application certification",
+  "source_sha256": {
+    "humanizer-formal": "ce510f07a2aa79d1e3d50de6daeae17f6aa3382b0f190daba043f2b9f28c5f38"
+  }
+}

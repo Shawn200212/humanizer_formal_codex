@@ -1,54 +1,90 @@
-[English](README.md) | [简体中文](README.zh-CN.md)
+# humanizer-formal for Codex
 
-<a id="humanizer-formal"></a>
+[中文说明](README.zh-CN.md)
 
-# Humanizer Formal
+## Purpose / 用途
 
-Chinese and English academic copyediting for research papers, theses, abstracts and reviewer
-responses. The focus is understandable scholarly meaning, evidence-faithful claims and a
-recognizable author voice—not a generic “human” style.
+**English**
 
-This repository was renamed from `Shawn200212/humanizer_codex` in September 2026. Its history
-is retained. Installable source is in the private
-[humanizer_formal_codex-core](https://github.com/Shawn200212/humanizer_formal_codex-core) repository.
-The UI display name is `humanizer_formal`; the validated Codex invocation is `$humanizer-formal`.
+This public repository contains the overview. The private core contains the usable skills.
 
-<a id="scope--两个版本的分工"></a>
-<a id="scope"></a>
-<a id="两个版本的分工"></a>
+**中文**
 
-## Scope
+本公开仓库提供介绍。私有核心仓库提供可使用的技能。
 
-The formal edition addresses unclear referents, logical scope, comparisons, evidence-to-claim
-relationships and bilingual inconsistencies. It distinguishes language repair from an author
-decision or a missing piece of evidence. It does not supply unreported findings or promise
-publication, authorship certification or detector evasion.
+## Capability / 能力
 
-For public-facing website copy, news/broadcast scripts and everyday explanations, see
-[Humanizer Informal](https://github.com/Shawn200212/humanizer_informal_codex).
-A research project website does not automatically need academic-paper prose.
+**English**
 
-<a id="what-is-public--公开边界与结果解释"></a>
-<a id="what-is-public"></a>
-<a id="公开边界与结果解释"></a>
+Chinese and English academic copyediting
 
-## What is public
+**中文**
 
-Only overview documentation, bibliographic metadata and bounded aggregate evaluation information
-are published here. Skill instructions, helper source, paper abstracts/full text, model artifacts,
-internal cases and user drafts are not published. The public overview is not an installable skill.
+中英文学术润色。保持事实、证据强度和作者立场。
 
-See [the September revision summary](reports/2026-09-13-revision.md) for current validation.
-Existing `data/`, `gallery/` and August training/forward-test reports describe the earlier
-abstract-corpus experiment. Its dated synthetic-filler classification metrics are **not** scores
-for either current editor. No language model was fine-tuned for this release.
+## Repository pair / 双仓
 
-<a id="licensing--许可"></a>
-<a id="licensing"></a>
-<a id="许可"></a>
+**English**
 
-## Licensing
+[Public overview](https://github.com/Shawn200212/humanizer_formal_codex) · [Private core](https://github.com/Shawn200212/humanizer_formal_codex-core)
 
-Repository prose and private skill source remain all rights reserved; see [LICENSE](LICENSE).
-Public aggregate measurements and CC0-derived bibliographic metadata in `data/` retain the
-separate terms in [LICENSE-DATA](LICENSE-DATA). Underlying papers retain their own rights.
+**中文**
+
+[公开介绍](https://github.com/Shawn200212/humanizer_formal_codex) · [私有核心](https://github.com/Shawn200212/humanizer_formal_codex-core)
+
+## Installation / 安装
+
+**English**
+
+Clone the private core with an account that has access. Run the included setup preview before installation.
+
+```text
+git clone https://github.com/Shawn200212/humanizer_formal_codex-core.git
+cd humanizer_formal_codex-core
+python install.py
+python install.py --apply
+```
+
+**中文**
+
+使用有权限的账户拉取私有核心仓库。先预览安装，再应用更改。
+
+## Invocation / 调用
+
+**English**
+
+After installation, invoke `$humanizer-formal` in Codex. Read the setup output for unresolved dependencies.
+
+**中文**
+
+安装后，在 Codex 中调用 `$humanizer-formal`。检查安装输出中的未满足依赖。
+
+## Prerequisites / 依赖
+
+**English**
+
+The package includes instructions and required small resources. External applications, project files and paper corpora remain separate prerequisites.
+
+**中文**
+
+包内含技能指令和必要的小型资源。外部应用、项目文件和论文库需要另行准备。
+
+## Verification / 核查
+
+**English**
+
+The release records structural checks, relevant local tests and bounded writing trials. These checks do not certify every workflow or model.
+
+**中文**
+
+本次发布记录结构检查、相关本地测试和有限写作试验。这些检查不能证明全部流程或模型均已通过。
+
+## Limits / 边界
+
+**English**
+
+No acceptance, authorship or universal quality guarantee is made. Live application operations require their own prerequisites and verification.
+
+**中文**
+
+本技能不保证录用、作者身份判断或通用写作质量。实际应用操作需要满足依赖并另行验证。
